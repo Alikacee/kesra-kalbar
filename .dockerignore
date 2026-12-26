@@ -1,0 +1,5 @@
+.git
+.gitignore
+poltesa_akademik.sql
+application/config/development/
+test_upload.php

@@ -1,0 +1,462 @@
+.geo h2 {
+	margin-bottom: 3px;
+}
+.geo b {
+	color: var(--green);
+}
+.geo .bar:last-child {
+	border: 0;
+	border-top: 1px solid var(--line);
+}
+.geogrid,
+.gis-columns {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 300px;
+}
+.gis-columns {
+	grid-template-columns: minmax(360px, 0.82fr) minmax(0, 1.18fr);
+	gap: 22px;
+	align-items: start;
+}
+.geolist {
+	padding: 20px;
+	overflow-y: auto;
+	max-height: 544px;
+}
+.geolist > .between {
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--line);
+}
+#districts {
+	margin: 9px 0;
+}
+#districts button,
+#places button {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+	width: 100%;
+	border-radius: 7px;
+	padding: 11px 8px;
+	font-weight: 500;
+	overflow-wrap: anywhere;
+}
+#districts button:hover,
+#places button:hover,
+#districts button[aria-pressed="true"] {
+	background: var(--soft);
+	color: var(--green);
+}
+#districts strong {
+	margin-left: auto;
+}
+#districts i {
+	flex: none;
+	width: 13px;
+	height: 13px;
+	border-radius: 4px;
+}
+#places {
+	margin-top: 6px;
+}
+#places button {
+	font-size: 13px;
+	color: var(--green);
+}
+#places button:before {
+	content: "•";
+	font-size: 22px;
+	line-height: 1;
+}
+.mapframe {
+	position: relative;
+	isolation: isolate;
+	min-width: 0;
+}
+.geomap {
+	width: 100%;
+	height: 544px;
+	background: #eaf4f6;
+	background-image:
+		linear-gradient(#dcecee 1px, transparent 1px),
+		linear-gradient(90deg, #dcecee 1px, transparent 1px);
+	background-size: 54px 54px;
+	font:
+		13px Inter,
+		sans-serif;
+	z-index: 0;
+}
+#gis-form + .geo .geomap {
+	cursor: crosshair;
+	height: 468px;
+}
+.mapbuttons {
+	position: absolute;
+	top: 14px;
+	left: 14px;
+	display: flex;
+	gap: 8px;
+	z-index: 1;
+}
+.mapbuttons button {
+	padding: 10px 12px;
+	border-radius: 7px;
+	background: white;
+	color: var(--green);
+	font-weight: 600;
+	font-size: 12px;
+	box-shadow: 0 1px 5px #1e45371a;
+}
+.mapbuttons button[aria-pressed="true"] {
+	background: var(--green);
+	color: white;
+}
+.mapbuttons .icon {
+	width: 15px;
+}
+.leaflet-container a {
+	display: inline;
+	color: var(--green);
+}
+.leaflet-control-zoom a {
+	display: block;
+}
+.leaflet-container .leaflet-control-attribution {
+	font-size: 10px;
+}
+.leaflet-popup-content {
+	font:
+		14px/1.5 Inter,
+		sans-serif;
+	overflow-wrap: anywhere;
+	min-width: 165px;
+}
+.leaflet-popup-content small {
+	margin: 6px 0;
+}
+.geocount {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	text-align: center;
+	font-weight: 650;
+	font-size: 12px;
+	color: #153d32;
+	text-shadow:
+		0 1px 2px white,
+		0 0 4px white;
+	white-space: nowrap;
+}
+.geocount strong,
+.geopin b {
+	display: grid;
+	place-items: center;
+	background: var(--green);
+	color: white;
+	text-shadow: none;
+	border: 2px solid white;
+	width: 28px;
+	height: 28px;
+	flex: none;
+	border-radius: 50%;
+	box-shadow: 0 2px 5px #143e3226;
+	font-size: 13px;
+}
+.geopin b {
+	width: 32px;
+	height: 32px;
+	transform: rotate(-45deg);
+	border-radius: 50% 50% 50% 0;
+}
+.geopin b:before {
+	content: "";
+	height: 9px;
+	width: 9px;
+	background: white;
+	border-radius: 50%;
+}
+.select2-container {
+	display: block;
+	margin-top: 7px;
+	max-width: 100%;
+	font-size: 14px;
+}
+.select2-container--default .select2-selection--single {
+	height: 44px;
+	border: 1px solid #cedcd4;
+	border-radius: 8px;
+}
+.select2-container--default
+	.select2-selection--single
+	.select2-selection__rendered {
+	line-height: 42px;
+	padding-left: 12px;
+	padding-right: 32px;
+}
+.select2-container--default
+	.select2-selection--single
+	.select2-selection__arrow {
+	height: 42px;
+	right: 6px;
+}
+.select2-container--default
+	.select2-results__option--highlighted[aria-selected] {
+	background: var(--green);
+}
+.select2-results__option {
+	padding: 10px 12px;
+	overflow-wrap: anywhere;
+}
+.select2-results__option--highlighted small {
+	color: white;
+}
+.select2-dropdown {
+	border-color: #cedcd4;
+}
+.select2-container--default .select2-search--dropdown .select2-search__field {
+	border-color: var(--line);
+	padding-left: 10px;
+}
+#coord-status {
+	font-weight: 600;
+	color: var(--green);
+}
+#coord-status.invalid {
+	color: var(--red);
+}
+#lokasi-proposal small {
+	margin-top: 6px;
+}
+#masjid-lookup label {
+	display: block;
+}
+#masjid-lookup small {
+	display: inline;
+	font-weight: 400;
+}
+#gis-form button:disabled {
+	cursor: not-allowed;
+}
+@media (max-width: 1100px) {
+	.geogrid {
+		grid-template-columns: minmax(0, 1fr) 250px;
+	}
+	.geolist {
+		padding: 12px;
+	}
+	.gis-columns {
+		gap: 12px;
+	}
+}
+@media (max-width: 850px) {
+	.geogrid,
+	.gis-columns {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.geolist {
+		max-height: none;
+	}
+	.geomap,
+	#gis-form + .geo .geomap {
+		height: 420px;
+	}
+	.geocount {
+		font-size: 10px;
+	}
+	.geocount strong {
+		width: 23px;
+		height: 23px;
+		font-size: 12px;
+	}
+	.gis-columns .two {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+@media (max-width: 440px) {
+	.gis-columns .two {
+		grid-template-columns: 1fr;
+	}
+	.mapbuttons {
+		left: 8px;
+		top: 8px;
+		gap: 5px;
+	}
+	.mapbuttons button {
+		padding: 9px;
+	}
+	.geocount {
+		font-size: 9px;
+	}
+	.geo .bar .actions {
+		gap: 13px;
+	}
+	.geo h2 {
+		font-size: 19px;
+	}
+}
+#places a {
+	display: block;
+	padding: 10px 8px;
+	font-size: 13px;
+	overflow-wrap: anywhere;
+}
+#places a:hover {
+	background: var(--paper);
+}
+#places a small {
+	margin-top: 3px;
+	color: var(--green);
+}
+.geogrid .geomap,
+.geolist {
+	height: 606px;
+	max-height: none;
+}
+#districts {
+	margin: 0;
+}
+#districts button {
+	padding: 0 2px;
+	height: 39px;
+	font-size: 14px;
+}
+#districts button:after {
+	content: "›";
+	color: var(--green);
+	margin-left: 6px;
+}
+#districts i {
+	width: 12px;
+	height: 12px;
+	border-radius: 3px;
+}
+.geogrid .geomap {
+	background-color: #e7f3f5;
+	background-size: 60px 60px;
+}
+.geocount > div {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2px;
+}
+.geocount.west span {
+	position: absolute;
+	right: 100%;
+	top: 5px;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+.geocount.west span:after {
+	content: "";
+	width: 40px;
+	height: 1px;
+	background: #427561;
+}
+#gis-form + .geo {
+	padding: 0 14px;
+}
+#gis-form + .geo .bar {
+	border: none;
+	padding: 18px 0;
+}
+#gis-form + .geo .geomap {
+	height: 320px;
+	border-radius: 10px;
+}
+#gis-form + .geo small {
+	display: block;
+}
+#region-detail {
+	max-width: min(810px, 94vw);
+	padding: 24px;
+}
+#region-detail h2 {
+	margin: 0 0 6px;
+}
+#region-count {
+	color: var(--green);
+	font-size: 15px;
+}
+#detail-map {
+	height: min(400px, 45vh);
+	border-radius: 12px;
+	margin: 18px 0;
+	background: #d5e3df;
+}
+#places {
+	max-height: 150px;
+	overflow: auto;
+	margin-bottom: 10px;
+}
+#places:empty {
+	display: none;
+}
+@media (max-width: 1100px) {
+	.geocount.west span:after {
+		width: 10px;
+	}
+	.geocount {
+		font-size: 10px;
+	}
+}
+@media (max-width: 850px) {
+	.geolist {
+		height: auto;
+	}
+	.geogrid .geomap {
+		height: 440px;
+	}
+	#districts button {
+		height: 36px;
+	}
+}
+@media (max-width: 600px) {
+	.compact-map .geocount span {
+		display: none !important;
+	}
+	.geocount strong {
+		width: 20px;
+		height: 20px;
+		font-size: 10px;
+		margin-top: 4px;
+	}
+	#region-detail {
+		padding: 14px;
+	}
+	.geogrid .geomap {
+		height: 385px;
+	}
+}
+
+#map-summary {
+	padding: 5px 0;
+	flex: 1;
+	min-width: 0;
+}
+#region-detail .iconbtn {
+	font-size: 26px;
+	color: var(--muted);
+}
+#detail-map .geopin b {
+	border-radius: 50%;
+	transform: none;
+}
+#detail-map .geopin b:before {
+	background: transparent;
+	border: 2px solid white;
+	border-radius: 50% 50% 50% 0;
+	transform: rotate(-45deg);
+	width: 11px;
+	height: 11px;
+}
+.compact-map .geocount span {
+	display: none;
+}
+.compact-map .geocount strong {
+	width: 20px;
+	height: 20px;
+	margin-top: 4px;
+	font-size: 11px;
+}
